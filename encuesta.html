@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Brawl Stars</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color:#f2f2f2;
+        }
+
+        form{
+            width:450px;
+            margin:30px auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        h2{
+            text-align:center;
+        }
+
+        label{
+            font-weight:bold;
+            display:block;
+            margin-top:15px;
+        }
+
+        input, select{
+            width:100%;
+            padding:8px;
+            margin-top:5px;
+        }
+
+        button{
+            margin-top:20px;
+            padding:10px 20px;
+        }
+
+        #fama{
+            display:none;
+        }
+    </style>
+</head>
+<body>
+
+<form action="#" method="post">
+
+<h2>Formulario de Brawl Stars</h2>
+
+<!-- Pregunta 1 -->
+<label>1. ¿Hace cuántos años juegas Brawl Stars?</label>
+
+<input type="radio" name="anios" value="1" required> 1 año<br>
+<input type="radio" name="anios" value="2"> 2 años<br>
+<input type="radio" name="anios" value="3"> 3 años<br>
+<input type="radio" name="anios" value="4"> 4 años<br>
+<input type="radio" name="anios" value="5"> 5 años<br>
+<input type="radio" name="anios" value="6"> 6 años<br>
+<input type="radio" name="anios" value="7"> 7 años<br>
+
+<!-- Pregunta 2 -->
+<label for="brawler">2. ¿Cuántos brawlers tienes?</label>
+<input type="number" id="brawler" name="brawler" min="1" max="104" required>
+
+<!-- Pregunta 3 -->
+<label for="prestigios">3. ¿Cuántos prestigios tienes?</label>
+<input type="number" id="prestigios" name="prestigios" min="1" max="104" required>
+
+<!-- Pregunta 4 -->
+<label for="copas">4. ¿Cuántas copas tienes?</label>
+<input type="number" id="copas" name="copas" min="1" max="400000" placeholder="Máximo 400000" required>
+
+<!-- Pregunta 5 -->
+<label for="rango">5. ¿Cuál fue tu rango máximo?</label>
+
+<select id="rango" name="rango" required>
+    <option value="">Seleccione una opción</option>
+    <option>Bronce</option>
+    <option>Plata</option>
+    <option>Oro</option>
+    <option>Diamante</option>
+    <option>Mítico</option>
+    <option>Legendario</option>
+    <option>Maestro</option>
+    <option>Pro</option>
+</select>
+
+<!-- Pregunta 6 -->
+<label>6. ¿Tienes fama?</label>
+
+<input type="radio" name="tieneFama" value="Si" onclick="mostrarFama()" required> Sí<br>
+<input type="radio" name="tieneFama" value="No" onclick="ocultarFama()"> No<br>
+
+<div id="fama">
+    <label for="tipoFama">Tipo de fama</label>
+
+    <select id="tipoFama" name="tipoFama">
+        <option value="">Seleccione una opción</option>
+        <option>Mundial</option>
+        <option>Lunar</option>
+        <option>Marciana</option>
+        <option>Saturnina</option>
+        <option>Solar</option>
+        <option>Meteórica</option>
+        <option>Alienígena</option>
+    </select>
+</div>
+
+<button type="submit">Enviar</button>
+<button type="reset">Borrar</button>
+
+</form>
+
+<script>
+function mostrarFama(){
+    document.getElementById("fama").style.display="block";
+}
+
+function ocultarFama(){
+    document.getElementById("fama").style.display="none";
+}
+</script>
+
+</body>
+</html>
